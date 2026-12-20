@@ -1,1 +1,0 @@
-Add your game files here and then you dont have to worry about how to launch the game because then it will find the game and launch it using the servers
